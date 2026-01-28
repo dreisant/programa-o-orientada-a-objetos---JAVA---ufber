@@ -1,0 +1,17 @@
+# --- Arquivos Compilados do Java ---
+*.class
+*.jar
+*.war
+
+# --- Arquivos específicos do BlueJ ---
+# O BlueJ gera esses arquivos para guardar o layout do diagrama
+*.ctxt
+package.bluej
+bluej.pkg
+README.TXT
+
+# --- Arquivos de Sistema e IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+*.code-workspace
